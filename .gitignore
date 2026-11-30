@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset and generated artifacts
+data/
+*.pkl
+*.pickle
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+.python-version
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
